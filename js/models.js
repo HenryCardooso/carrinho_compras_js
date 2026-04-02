@@ -19,7 +19,7 @@ let modelsJson = [
     {
         id: 2,
         name: 'Focke Wulf Fw190 A5',
-        img: 'img/Fw190A5.png',
+        img: 'img/Fw190xA5.png',
         price: [80.00, 150.00, 200.00],
         sizes: ['1/144', '1/48', '1/32'],
         description: 'Caça de motor em estrela da Luftwaffe, temido em médias e baixas altitudes'
